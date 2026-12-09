@@ -1,0 +1,3 @@
+# Repo-local dictionary for cspell: this repo's own words, one per line.
+# cspell.json is the same file in every pixi repo of this group and
+# wires this file in as a dictionary.
